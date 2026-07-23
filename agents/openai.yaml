@@ -1,4 +1,4 @@
 interface:
   display_name: "局外人"
-  short_description: "跳出既有思维框架，从真正不同的局外视角重构问题并暴露盲区"
-  default_prompt: "Use $juwairen to examine this problem from a genuinely different perspective and expose hidden assumptions."
+  short_description: "在开发前识别认知误区，暂停错误方向并用证据共同校正路线"
+  default_prompt: "Use $juwairen to challenge my development premise, pause on material mistakes, and discuss a better direction before implementation."
