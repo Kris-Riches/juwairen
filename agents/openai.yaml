@@ -1,0 +1,4 @@
+interface:
+  display_name: "局外人"
+  short_description: "跳出既有思维框架，从真正不同的局外视角重构问题并暴露盲区"
+  default_prompt: "Use $juwairen to examine this problem from a genuinely different perspective and expose hidden assumptions."
